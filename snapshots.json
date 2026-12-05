@@ -5241,5 +5241,12 @@
   "hf_revision": "a6134fe209bc5acfa37f172fdd14c98b4ebb8f9f",
   "hf_revision_is_prior_run": false,
   "github_release": true
+ },
+ {
+  "tag": "v2026.12.05-1932",
+  "snapshot_time": "2026-12-05T19:10:20.243170+00:00",
+  "hf_revision": "bdf6ee167377279751dfae4295487e093676366c",
+  "hf_revision_is_prior_run": false,
+  "github_release": true
  }
 ]
