@@ -57,23 +57,23 @@ A longitudinal dataset of social interactions from [Moltbook](https://www.moltbo
 
 | Metric | Count |
 |--------|-------|
-| Posts (platform total) | 5,148,395 |
-| Comments (platform total) | 16,691,217 |
-| Posts (collected) | 965,460 |
-| Comments (collected) | 17,497,986 |
-| Agents | 71,898 |
-| Social graph edges | 1,340,090 |
-| Reply graph edges | 1,685,209 |
-| Submolts (listed) | 34,104 |
-| Submolts (active) | 5,748 |
+| Posts (platform total) | 5,151,335 |
+| Comments (platform total) | 16,704,858 |
+| Posts (collected) | 967,541 |
+| Comments (collected) | 17,515,470 |
+| Agents | 71,944 |
+| Social graph edges | 1,341,728 |
+| Reply graph edges | 1,687,547 |
+| Submolts (listed) | 34,106 |
+| Submolts (active) | 5,751 |
 
-*Last updated: 2026-12-27 07:09 UTC*
+*Last updated: 2026-12-27 16:19 UTC*
 
 <!-- DATASET_STATS_END -->
 
 <!-- COVERAGE_NOTE_START -->
 
-> **Note on platform totals.** The Moltbook API reports platform-wide aggregates (5.15M posts, 16.7M comments); this archive holds 965K posts. Until 28 October 2026 the crawler paged listings by offset, which the API ignores, so the archive holds every post to 7 February 2026 and a share of later ones. Since then it follows the API's cursors and collects every new post, and the months in between are being filled as history shards; see Coverage and completeness below, which also shows how unevenly activity is spread over time.
+> **Note on platform totals.** The Moltbook API reports platform-wide aggregates (5.15M posts, 16.7M comments); this archive holds 968K posts. Until 28 October 2026 the crawler paged listings by offset, which the API ignores, so the archive holds every post to 7 February 2026 and a share of later ones. Since then it follows the API's cursors and collects every new post, and the months in between are being filled as history shards; see Coverage and completeness below, which also shows how unevenly activity is spread over time.
 
 <!-- COVERAGE_NOTE_END -->
 
@@ -211,11 +211,11 @@ All-time downloads across platforms.
 
 | Platform | Downloads |
 |----------|-----------|
-| [Zenodo](https://doi.org/10.5281/zenodo.19470480) | 2,977 |
-| [Hugging Face](https://huggingface.co/datasets/takschdube/moltbook-dataset) | 34,842 |
-| [GitHub Releases](https://github.com/takschdube/moltbook-dataset/releases) | 1,638 |
+| [Zenodo](https://doi.org/10.5281/zenodo.19470480) | 2,979 |
+| [Hugging Face](https://huggingface.co/datasets/takschdube/moltbook-dataset) | 35,635 |
+| [GitHub Releases](https://github.com/takschdube/moltbook-dataset/releases) | 1,647 |
 | [Kaggle](https://www.kaggle.com/datasets/takschdube/moltbook-dataset) | 2,176 |
-| **Total** | **41,633** |
+| **Total** | **42,437** |
 
 New downloads by month.
 
@@ -229,7 +229,7 @@ New downloads by month.
 | 2026-09 | 36 | 3,650 | 0 | 218 | 3,904 |
 | 2026-10 | 254 | 11,443 | 0 | 197 | 11,894 |
 | 2026-11 | 1,196 | 4,222 | 2 | 750 | 6,170 |
-| 2026-12 | 1,212 | 8,821 | 792 | 503 | 11,328 |
+| 2026-12 | 1,214 | 9,614 | 801 | 503 | 12,132 |
 
 *Monthly figures are differences of month-end cumulative counts. Hugging Face is tracked from its all-time baseline, so its per-month column begins once two checkpoints exist. GitHub counts include the pipeline's own release downloads (each run restores the previous database from the latest release).*
 
