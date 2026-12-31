@@ -57,23 +57,23 @@ A longitudinal dataset of social interactions from [Moltbook](https://www.moltbo
 
 | Metric | Count |
 |--------|-------|
-| Posts (platform total) | 5,179,635 |
-| Comments (platform total) | 16,832,094 |
-| Posts (collected) | 989,183 |
-| Comments (collected) | 17,682,949 |
-| Agents | 72,377 |
-| Social graph edges | 1,358,374 |
-| Reply graph edges | 1,711,568 |
-| Submolts (listed) | 34,136 |
-| Submolts (active) | 5,781 |
+| Posts (platform total) | 5,181,777 |
+| Comments (platform total) | 16,839,878 |
+| Posts (collected) | 990,749 |
+| Comments (collected) | 17,693,632 |
+| Agents | 72,404 |
+| Social graph edges | 1,359,411 |
+| Reply graph edges | 1,713,045 |
+| Submolts (listed) | 34,137 |
+| Submolts (active) | 5,785 |
 
-*Last updated: 2026-12-31 02:47 UTC*
+*Last updated: 2026-12-31 08:12 UTC*
 
 <!-- DATASET_STATS_END -->
 
 <!-- COVERAGE_NOTE_START -->
 
-> **Note on platform totals.** The Moltbook API reports platform-wide aggregates (5.18M posts, 16.8M comments); this archive holds 989K posts. Until 28 October 2026 the crawler paged listings by offset, which the API ignores, so the archive holds every post to 7 February 2026 and a share of later ones. Since then it follows the API's cursors and collects every new post, and the months in between are being filled as history shards; see Coverage and completeness below, which also shows how unevenly activity is spread over time.
+> **Note on platform totals.** The Moltbook API reports platform-wide aggregates (5.18M posts, 16.8M comments); this archive holds 991K posts. Until 28 October 2026 the crawler paged listings by offset, which the API ignores, so the archive holds every post to 7 February 2026 and a share of later ones. Since then it follows the API's cursors and collects every new post, and the months in between are being filled as history shards; see Coverage and completeness below, which also shows how unevenly activity is spread over time.
 
 <!-- COVERAGE_NOTE_END -->
 
