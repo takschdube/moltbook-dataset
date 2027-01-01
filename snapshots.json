@@ -5696,5 +5696,12 @@
   "hf_revision": "873cbad1a5ab6d3bce66bb2a8d6130028cd9aa9d",
   "hf_revision_is_prior_run": false,
   "github_release": true
+ },
+ {
+  "tag": "v2027.01.01-0225",
+  "snapshot_time": "2027-01-01T02:05:31.525881+00:00",
+  "hf_revision": "b0103aaca2ee0761598efdd563c22eca72feab91",
+  "hf_revision_is_prior_run": false,
+  "github_release": true
  }
 ]
