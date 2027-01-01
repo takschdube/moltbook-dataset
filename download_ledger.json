@@ -1,8 +1,8 @@
 {
   "all_time": {
     "zenodo": 2990,
-    "github": 1846,
-    "kaggle": 2225,
+    "github": 1857,
+    "kaggle": 2241,
     "huggingface": 39108
   },
   "monthly": {
@@ -61,8 +61,8 @@
     "2027-01": {
       "zenodo": 2990,
       "huggingface": 39108,
-      "github": 1846,
-      "kaggle": 2225
+      "github": 1857,
+      "kaggle": 2241
     }
   },
   "monthly_new": {
@@ -132,9 +132,9 @@
     "2027-01": {
       "zenodo": 1,
       "huggingface": 1003,
-      "github": 12,
-      "kaggle": 0,
-      "total": 1016
+      "github": 23,
+      "kaggle": 16,
+      "total": 1043
     }
   },
   "urls": {
@@ -143,8 +143,8 @@
     "github": "https://github.com/takschdube/moltbook-dataset/releases",
     "kaggle": "https://www.kaggle.com/datasets/takschdube/moltbook-dataset"
   },
-  "total_all_time": 46169,
-  "updated_at": "2027-01-01T02:31:17.229084+00:00",
+  "total_all_time": 46196,
+  "updated_at": "2027-01-01T08:30:45.409552+00:00",
   "notes": {
     "huggingface": "all-time baseline 3370 seeded from downloadsAllTime; monthly tracking starts at the next reading. History excluded because the README stored the rolling 30-day field.",
     "zenodo": "2026-07-17 correction: readings before this date summed the all-versions aggregate once per version record returned by the search API, inflating counts by the page size (about 100x). History reconstructed from the known version counts: month-end aggregates 0 (Apr), 3 (May), 97 (Jun). Counts from here on are the true all-versions aggregate.",
