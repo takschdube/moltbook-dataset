@@ -57,17 +57,17 @@ A longitudinal dataset of social interactions from [Moltbook](https://www.moltbo
 
 | Metric | Count |
 |--------|-------|
-| Posts (platform total) | 5,197,355 |
-| Comments (platform total) | 16,907,188 |
-| Posts (collected) | 1,002,998 |
-| Comments (collected) | 17,777,689 |
-| Agents | 72,614 |
-| Social graph edges | 1,367,438 |
-| Reply graph edges | 1,724,653 |
-| Submolts (listed) | 34,153 |
+| Posts (platform total) | 5,199,587 |
+| Comments (platform total) | 16,915,270 |
+| Posts (collected) | 1,004,506 |
+| Comments (collected) | 17,787,863 |
+| Agents | 72,639 |
+| Social graph edges | 1,368,381 |
+| Reply graph edges | 1,726,005 |
+| Submolts (listed) | 34,154 |
 | Submolts (active) | 5,804 |
 
-*Last updated: 2027-01-02 03:37 UTC*
+*Last updated: 2027-01-02 08:34 UTC*
 
 <!-- DATASET_STATS_END -->
 
@@ -213,9 +213,9 @@ All-time downloads across platforms.
 |----------|-----------|
 | [Zenodo](https://doi.org/10.5281/zenodo.19470480) | 2,990 |
 | [Hugging Face](https://huggingface.co/datasets/takschdube/moltbook-dataset) | 39,674 |
-| [GitHub Releases](https://github.com/takschdube/moltbook-dataset/releases) | 1,866 |
+| [GitHub Releases](https://github.com/takschdube/moltbook-dataset/releases) | 1,994 |
 | [Kaggle](https://www.kaggle.com/datasets/takschdube/moltbook-dataset) | 2,242 |
-| **Total** | **46,772** |
+| **Total** | **46,900** |
 
 New downloads by month.
 
@@ -230,7 +230,7 @@ New downloads by month.
 | 2026-10 | 254 | 11,443 | 0 | 197 | 11,894 |
 | 2026-11 | 1,196 | 4,222 | 2 | 750 | 6,170 |
 | 2026-12 | 1,224 | 12,084 | 988 | 552 | 14,848 |
-| 2027-01 | 1 | 1,569 | 32 | 17 | 1,619 |
+| 2027-01 | 1 | 1,569 | 160 | 17 | 1,747 |
 
 *Monthly figures are differences of month-end cumulative counts. Hugging Face is tracked from its all-time baseline, so its per-month column begins once two checkpoints exist. GitHub counts include the pipeline's own release downloads (each run restores the previous database from the latest release).*
 
